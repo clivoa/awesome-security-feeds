@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-21T13:39:03.771862+00:00",
-  "total": 1146,
+  "generated_at": "2026-11-29T14:58:58.717570+00:00",
+  "total": 1147,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -1315,6 +1315,13 @@
       "url": "https://grahamcluley.com/feed",
       "title": "Graham Cluley",
       "description": "News, research, and updates on general security & blogs from Graham Cluley.",
+      "type": "rss",
+      "category": "General Security & Blogs"
+    },
+    {
+      "url": "https://www.grep.tips/articles/category/security/feed.xml",
+      "title": "grep.tips Security & Privacy",
+      "description": "Security news and explainers with linked primary sources.",
       "type": "rss",
       "category": "General Security & Blogs"
     },
