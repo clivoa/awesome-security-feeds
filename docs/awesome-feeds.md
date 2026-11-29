@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-11-21T13:39:02.020832+00:00` (UTC)
+**Generated:** `2026-11-29T14:58:57.399568+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -14,7 +14,7 @@ This page contains the full, categorized feed list maintained in this repository
 - [Crypto & Blockchain Security](#crypto-blockchain-security) (10)
 - [Cybercrime, Darknet & Leaks](#cybercrime-darknet-leaks) (32)
 - [DFIR & Forensics](#dfir-forensics) (44)
-- [General Security & Blogs](#general-security-blogs) (287)
+- [General Security & Blogs](#general-security-blogs) (288)
 - [Government, CERT & Advisories](#government-cert-advisories) (48)
 - [Leaks & Breaches](#leaks-breaches) (18)
 - [Malware & Threat Research](#malware-threat-research) (96)
@@ -134,7 +134,7 @@ Total: **44**
 
 ## General Security & Blogs
 
-Total: **287**
+Total: **288**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -240,6 +240,7 @@ Total: **287**
 | Good Workaround! | Security research and blog updates from Good Workaround!. | RSS | <https://goodworkaround.com/feed> |
 | GovInfoSecurity.com RSS Syndication | GovInfoSecurity.com RSS News Feeds on government information security news, regulations, blogs and education |  | <https://www.govinfosecurity.com/rss-feeds> |
 | Graham Cluley | News, research, and updates on general security & blogs from Graham Cluley. | RSS | <https://grahamcluley.com/feed> |
+| grep.tips Security & Privacy | Security news and explainers with linked primary sources. | RSS | <https://www.grep.tips/articles/category/security/feed.xml> |
 | GrimmzSec | Security research and blog updates from GrimmzSec. | RSS | <https://grimmie.net/feed> |
 | Guard Labs | Security research and blog updates from Guard Labs. | RSS | <https://labs.guard.io/feed> |
 | gynvael.coldwind//vx.log (pl) | Security research and blog updates from gynvael.coldwind//vx.log (pl). | RSS | <https://feeds.feedburner.com/GynvaelColdwindPL> |
