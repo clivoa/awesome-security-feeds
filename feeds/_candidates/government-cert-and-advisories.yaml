@@ -1,0 +1,17 @@
+- url: https://blog.github.com/feed/
+  category: Government / CERT & Advisories
+  title: The GitHub Blog
+  type: rss
+  description: Updates, ideas, and inspiration from GitHub to help developers build
+    and design software.
+  discovery:
+    discovered_at: '2026-12-07T19:29:26.599342Z'
+    score: 16
+    matched_keywords:
+    - advisory
+    - rce
+    - ttp
+    - vuln
+    - vulnerability
+    discovered_via: rel=alternate
+    url_hash: afeca3fbfacc17a3eb9c4e14a3b7ed9d8db2c8e9
