@@ -494,7 +494,7 @@
       <outline text="Hacker Noon - cybersecurity" title="Hacker Noon - cybersecurity" type="rss" xmlUrl="https://hackernoon.com/tagged/cybersecurity/feed" htmlUrl="https://hackernoon.com/tagged/cybersecurity/feed" description="How hackers start their afternoons." />
       <outline text="Hacking The Cloud" title="Hacking The Cloud" type="rss" xmlUrl="https://hackingthe.cloud/feed_rss_updated.xml" htmlUrl="https://hackingthe.cloud/feed_rss_updated.xml" description="The encyclopedia for offensive security in the cloud." />
       <outline text="Information Security Buzz" title="Information Security Buzz" type="rss" xmlUrl="https://feeds.feedburner.com/InformationSecurityBuzz" htmlUrl="https://feeds.feedburner.com/InformationSecurityBuzz" description="Information Security News With Experts Analysis." />
-      <outline text="Intezer Blog" title="Intezer Blog" type="rss" xmlUrl="https://www.intezer.com/blog/feed" htmlUrl="https://www.intezer.com/blog/feed" description="News, research, and updates on general security &amp; blogs from Intezer Blog." />
+      <outline text="Intezer Research" title="Intezer Research" type="rss" xmlUrl="https://research.intezer.com/blog/index.xml" htmlUrl="https://research.intezer.com/blog/index.xml" description="Malware analysis and threat research from Intezer." />
       <outline text="ITPro" title="ITPro" type="rss" xmlUrl="https://www.itpro.com/feeds/tag/security" htmlUrl="https://www.itpro.com/feeds/tag/security" description="We provide the most comprehensive content to aid B2B IT decision making." />
       <outline text="Kali Linux activity" title="Kali Linux activity" type="atom" xmlUrl="https://gitlab.com/kalilinux.atom" htmlUrl="https://gitlab.com/kalilinux.atom" description="Updates from Kali Linux activity covering threat intel." />
       <outline text="Kaspersky Securelist" title="Kaspersky Securelist" type="rss" xmlUrl="https://securelist.com/feed" htmlUrl="https://securelist.com/feed" description="Malware and threat research updates from Kaspersky Securelist." />
@@ -734,6 +734,9 @@
       <outline text="What the Hack with Adam Levin Archives - Loud Tree Media" title="What the Hack with Adam Levin Archives - Loud Tree Media" type="rss" xmlUrl="https://loudtreemedia.com/shows/what-the-hack-with-adam-levin/feed" htmlUrl="https://loudtreemedia.com/shows/what-the-hack-with-adam-levin/feed" description="Podcast or video feed from What the Hack with Adam Levin Archives - Loud Tree Media." />
       <outline text="What the Shell?" title="What the Shell?" type="rss" xmlUrl="https://feed.podbean.com/whattheshell/feed.xml" htmlUrl="https://feed.podbean.com/whattheshell/feed.xml" description="Welcome to ”What the Shell?” where I dive into major hacks and vulnerabilities in a way meant to be accessible by anyone. Come with me as we look at each incident through an exciting lens of curiosity. Join us on our..." />
       <outline text="Wild West Hackin&amp;#x27; Fest" title="Wild West Hackin&amp;#x27; Fest" type="atom" xmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCef0TWni8ghLcJphdmDBoxw" htmlUrl="https://www.youtube.com/feeds/videos.xml?channel_id=UCef0TWni8ghLcJphdmDBoxw" description="Video uploads from Wild West Hackin' Fest on YouTube." />
+    </outline>
+    <outline text="Security (General) &amp; Blogs" title="Security (General) &amp; Blogs">
+      <outline text="Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet" title="Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet" type="rss" xmlUrl="https://kismetwireless.net/index.xml" htmlUrl="https://kismetwireless.net/index.xml" description="Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet" />
     </outline>
     <outline text="Vendors &amp; Product Blogs" title="Vendors &amp; Product Blogs">
       <outline text="/dev/random" title="/dev/random" type="rss" xmlUrl="https://blog.rootshell.be/feed" htmlUrl="https://blog.rootshell.be/feed" description="&amp;quot;If the enemy leaves a door open, you must rush in.&amp;quot; - Sun Tzu" />
@@ -1172,6 +1175,7 @@
       <outline text="Xplico" title="Xplico" type="rss" xmlUrl="https://www.xplico.org/feed" htmlUrl="https://www.xplico.org/feed" description="Open Source Network Forensic Analysis Tool (NFAT)" />
       <outline text="XPN InfoSec Blog" title="XPN InfoSec Blog" type="rss" xmlUrl="https://blog.xpnsec.com/rss.xml" htmlUrl="https://blog.xpnsec.com/rss.xml" description="Security research and blog updates from XPN InfoSec Blog." />
       <outline text="Zero Day Initiative - Blog" title="Zero Day Initiative - Blog" type="atom" xmlUrl="https://zerodayinitiative.com/blog/atom.xml" htmlUrl="https://zerodayinitiative.com/blog/atom.xml" description="Updates from Zero Day Initiative - Blog." />
+      <outline text="ZERONT" title="ZERONT" type="rss" xmlUrl="https://dankezo.github.io/zeront/feed.xml" htmlUrl="https://dankezo.github.io/zeront/feed.xml" description="CISA KEV updates and remediation summaries for vulnerability triage." />
     </outline>
   </body>
 </opml>

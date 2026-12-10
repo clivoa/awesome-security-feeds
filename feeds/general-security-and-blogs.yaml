@@ -411,7 +411,7 @@
   title: Deeplinks
   type: ''
   description: 'EFF&#x27;s Deeplinks Blog: Noteworthy news from around the internet'
-- url: https://def.camp/feed/
+- url: https://def.camp/feed
   category: General Security & Blogs
   title: DefCamp
   type: rss
@@ -504,11 +504,12 @@
   type: rss
   description: News, research, and updates on general security & blogs from GBHackers
     News.
-- url: https://ghostproject.fr/feed/
+- url: https://ghostproject.fr/feed
   category: General Security & Blogs
   title: GhostProject
   type: rss
-  description: French-language cybersecurity, privacy, and defensive technology articles from GhostProject.
+  description: French-language cybersecurity, privacy, and defensive technology articles
+    from GhostProject.
 - url: https://goingbeyondgrep.com/index.xml
   category: General Security & Blogs
   title: Going Beyond Grep
@@ -690,16 +691,17 @@
   title: Jfmeee (Hashnode)
   type: rss
   description: Security research and blog updates from Jfmeee (Hashnode).
-- url: https://joho-todai.com/tag/security/rss/
-  category: General Security & Blogs
-  title: Joho no Todai — Security
-  type: rss
-  description: Security-related technology news and analysis from Joho no Todai (Japanese-language feed).
 - url: https://johnjhacking.com/index.xml
   category: General Security & Blogs
   title: John J Hacking
   type: ''
   description: Recent content on John J Hacking
+- url: https://joho-todai.com/tag/security/rss
+  category: General Security & Blogs
+  title: Joho no Todai — Security
+  type: rss
+  description: Security-related technology news and analysis from Joho no Todai (Japanese-language
+    feed).
 - url: https://jsecurity101.medium.com/feed
   category: General Security & Blogs
   title: Jsecurity101 (Medium)
@@ -954,11 +956,12 @@
   title: Paged Out! Magazine
   type: rss
   description: Security research and blog updates from Paged Out! Magazine.
-- url: https://parrotlinux.org/feed/
+- url: https://parrotlinux.org/feed
   category: General Security & Blogs
   title: Parrot Linux
   type: rss
-  description: Security distribution news, technical guides, and project updates from Parrot Linux.
+  description: Security distribution news, technical guides, and project updates from
+    Parrot Linux.
 - url: https://pascscha.ch/weblog/rss
   category: General Security & Blogs
   title: Pascal Schärli
@@ -1504,3 +1507,8 @@
   title: Zhongquan Li’s blogs
   type: rss
   description: Security research and blog updates from Zhongquan Li’s blogs.
+- url: https://kismetwireless.net/index.xml
+  category: Security (General) & Blogs
+  title: 'Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet'
+  type: rss
+  description: 'Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet'

@@ -1,8 +1,3 @@
-- url: https://psirt.com/feed/kev.xml
-  category: Government, CERT & Advisories
-  title: PSIRT.COM — CISA KEV Feed
-  type: rss
-  description: Recently added Known Exploited Vulnerabilities from CISA
 - url: https://www.cyber.gc.ca/api/cccs/rss/v1/get?feed=alerts_advisories&lang=en
   category: Government, CERT & Advisories
   title: Alerts and advisories
@@ -222,6 +217,11 @@
   type: rss
   description: Official advisories and security updates from PCI Security Standards
     Blog.
+- url: https://psirt.com/feed/kev.xml
+  category: Government, CERT & Advisories
+  title: PSIRT.COM — CISA KEV Feed
+  type: rss
+  description: Recently added Known Exploited Vulnerabilities from CISA
 - url: https://rewardsforjustice.net/feed
   category: Government, CERT & Advisories
   title: Rewards For Justice
