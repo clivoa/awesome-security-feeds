@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T14:58:58.717570+00:00",
+  "generated_at": "2026-12-10T18:37:30.087607+00:00",
   "total": 1147,
   "feeds": [
     {
@@ -3342,9 +3342,9 @@
       "category": "Malware & Threat Research"
     },
     {
-      "url": "https://www.intezer.com/blog/feed",
-      "title": "Intezer Blog",
-      "description": "News, research, and updates on general security & blogs from Intezer Blog.",
+      "url": "https://research.intezer.com/blog/index.xml",
+      "title": "Intezer Research",
+      "description": "Malware analysis and threat research from Intezer.",
       "type": "rss",
       "category": "Malware & Threat Research"
     },
