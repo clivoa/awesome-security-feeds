@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:37:30.087607+00:00",
-  "total": 1147,
+  "generated_at": "2026-12-10T18:37:34.565036+00:00",
+  "total": 1148,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -8029,6 +8029,13 @@
       "title": "Zero Day Initiative - Blog",
       "description": "Updates from Zero Day Initiative - Blog.",
       "type": "atom",
+      "category": "Vulnerabilities, CVEs & Exploits"
+    },
+    {
+      "url": "https://dankezo.github.io/zeront/feed.xml",
+      "title": "ZERONT",
+      "description": "CISA KEV updates and remediation summaries for vulnerability triage.",
+      "type": "rss",
       "category": "Vulnerabilities, CVEs & Exploits"
     }
   ]
