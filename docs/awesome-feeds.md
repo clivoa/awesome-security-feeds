@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-11-29T14:58:57.399568+00:00` (UTC)
+**Generated:** `2026-12-15T18:51:03.526338+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -14,14 +14,15 @@ This page contains the full, categorized feed list maintained in this repository
 - [Crypto & Blockchain Security](#crypto-blockchain-security) (10)
 - [Cybercrime, Darknet & Leaks](#cybercrime-darknet-leaks) (32)
 - [DFIR & Forensics](#dfir-forensics) (44)
-- [General Security & Blogs](#general-security-blogs) (288)
+- [General Security & Blogs](#general-security-blogs) (289)
 - [Government, CERT & Advisories](#government-cert-advisories) (48)
 - [Leaks & Breaches](#leaks-breaches) (18)
 - [Malware & Threat Research](#malware-threat-research) (96)
 - [OSINT, Communities & Subreddits](#osint-communities-subreddits) (33)
 - [Podcasts & YouTube](#podcasts-youtube) (144)
+- [Security (General) & Blogs](#security-general-blogs) (1)
 - [Vendors & Product Blogs](#vendors-product-blogs) (203)
-- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (231)
+- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (232)
 
 ---
 
@@ -134,7 +135,7 @@ Total: **44**
 
 ## General Security & Blogs
 
-Total: **288**
+Total: **289**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -151,6 +152,7 @@ Total: **288**
 | Adnan The Khan | Security research and blog updates from Adnan The Khan. | RSS | <https://adnanthekhan.com/feed> |
 | Adventures in IoT | Security research and blog updates from Adventures in IoT. | RSS | <https://v3rtigo.org/index.xml> |
 | Aircrack-ng | Official Aircrack-ng blog | RSS | <https://aircrack-ng.blogspot.com/feeds/posts/default?alt=rss> |
+| Aleksei Aleinikov — Cloud & AI Security | Production cloud security, Zero Trust, IAM, Kubernetes hardening, and AI security engineering deep-dives. | RSS | <https://www.alekseialeinikov.com/feed-security.xml> |
 | Allele Security Intelligence | Security research and blog updates from Allele Security Intelligence. | RSS | <https://allelesecurity.com.br/blog/feed> |
 | Almost Secure | Security research and blog updates from Almost Secure. | RSS | <https://palant.info/rss.xml> |
 | Amal Murali | Security research and blog updates from Amal Murali. | RSS | <https://amalmurali.me/index.xml> |
@@ -217,7 +219,7 @@ Total: **288**
 | David Buchanan's Blog | Security research and blog updates from David Buchanan's Blog. | RSS | <https://www.da.vidbuchanan.co.uk/blog/rss.xml> |
 | Deda | Security research and blog updates from Deda. | RSS | <https://deda.lol/index.xml> |
 | Deeplinks | EFF&#x27;s Deeplinks Blog: Noteworthy news from around the internet |  | <https://www.eff.org/rss/updates.xml> |
-| DefCamp | Cybersecurity conference news, research, and technical talks from DefCamp. | RSS | <https://def.camp/feed/> |
+| DefCamp | Cybersecurity conference news, research, and technical talks from DefCamp. | RSS | <https://def.camp/feed> |
 | defend.network | Verified daily cyber threat briefings and weekly vulnerability reports; CVEs checked against NVD and CISA KEV. | RSS | <https://defend.network/feed.xml> |
 | DFSEC Research | Security research and blog updates from DFSEC Research. | RSS | <https://blog.dfsec.com/feed.xml> |
 | DoublePulsar - Medium | Security research and blog updates from DoublePulsar - Medium. | RSS | <https://doublepulsar.com/feed> |
@@ -235,7 +237,7 @@ Total: **288**
 | Frey's CyberSec Blog | Security research and blog updates from Frey's CyberSec Blog. | RSS | <https://freyxfi.github.io/feed.xml> |
 | Frida • A world-class dynamic instrumentation toolkit | Security research and blog updates from Frida • A world-class dynamic instrumentation toolkit. | RSS | <https://frida.re/feed.xml> |
 | GBHackers News | News, research, and updates on general security & blogs from GBHackers News. | RSS | <https://gbhackers.com/feed> |
-| GhostProject | French-language cybersecurity, privacy, and defensive technology articles from GhostProject. | RSS | <https://ghostproject.fr/feed/> |
+| GhostProject | French-language cybersecurity, privacy, and defensive technology articles from GhostProject. | RSS | <https://ghostproject.fr/feed> |
 | Going Beyond Grep | Security research and blog updates from Going Beyond Grep. | RSS | <https://goingbeyondgrep.com/index.xml> |
 | Good Workaround! | Security research and blog updates from Good Workaround!. | RSS | <https://goodworkaround.com/feed> |
 | GovInfoSecurity.com RSS Syndication | GovInfoSecurity.com RSS News Feeds on government information security news, regulations, blogs and education |  | <https://www.govinfosecurity.com/rss-feeds> |
@@ -272,7 +274,7 @@ Total: **288**
 | Jan Brennenstuhl | News, research, and updates on general security & blogs from Jan Brennenstuhl. | RSS | <https://www.janbrennenstuhl.eu/index.xml> |
 | Jfmeee (Hashnode) | Security research and blog updates from Jfmeee (Hashnode). | RSS | <https://jfmeee.hashnode.dev/rss.xml> |
 | John J Hacking | Recent content on John J Hacking |  | <https://johnjhacking.com/index.xml> |
-| Joho no Todai — Security | Security-related technology news and analysis from Joho no Todai (Japanese-language feed). | RSS | <https://joho-todai.com/tag/security/rss/> |
+| Joho no Todai — Security | Security-related technology news and analysis from Joho no Todai (Japanese-language feed). | RSS | <https://joho-todai.com/tag/security/rss> |
 | Jsecurity101 (Medium) | Security research and blog updates from Jsecurity101 (Medium). | RSS | <https://jsecurity101.medium.com/feed> |
 | Jub0bs | Security research and blog updates from Jub0bs. | RSS | <https://jub0bs.com/index.xml> |
 | Just Another Blog | Security research and blog updates from Just Another Blog. | RSS | <https://s1ckb017.github.io/feed.xml> |
@@ -322,7 +324,7 @@ Total: **288**
 | OSV Blog | Security research and blog updates from OSV Blog. | RSS | <https://osv.dev/blog/index.xml> |
 | OWASP | News, research, and updates on general security & blogs from OWASP. | RSS | <https://owasp.org/feed.xml> |
 | Paged Out! Magazine | Security research and blog updates from Paged Out! Magazine. | RSS | <https://pagedout.institute/atom.xml> |
-| Parrot Linux | Security distribution news, technical guides, and project updates from Parrot Linux. | RSS | <https://parrotlinux.org/feed/> |
+| Parrot Linux | Security distribution news, technical guides, and project updates from Parrot Linux. | RSS | <https://parrotlinux.org/feed> |
 | Pascal Schärli | Security research and blog updates from Pascal Schärli. | RSS | <https://pascscha.ch/weblog/rss> |
 | Pbom | Security research and blog updates from Pbom. | RSS | <https://pbom.dev/feed> |
 | Pen Test Partners | 502 Bad Gateway nginx |  | <https://www.pentestpartners.com/feed> |
@@ -550,7 +552,7 @@ Total: **96**
 | Hacker Noon - cybersecurity | How hackers start their afternoons. |  | <https://hackernoon.com/tagged/cybersecurity/feed> |
 | Hacking The Cloud | The encyclopedia for offensive security in the cloud. | RSS | <https://hackingthe.cloud/feed_rss_updated.xml> |
 | Information Security Buzz | Information Security News With Experts Analysis. |  | <https://feeds.feedburner.com/InformationSecurityBuzz> |
-| Intezer Blog | News, research, and updates on general security & blogs from Intezer Blog. | RSS | <https://www.intezer.com/blog/feed> |
+| Intezer Research | Malware analysis and threat research from Intezer. | RSS | <https://research.intezer.com/blog/index.xml> |
 | ITPro | We provide the most comprehensive content to aid B2B IT decision making. |  | <https://www.itpro.com/feeds/tag/security> |
 | Kali Linux activity | Updates from Kali Linux activity covering threat intel. | ATOM | <https://gitlab.com/kalilinux.atom> |
 | Kaspersky Securelist | Malware and threat research updates from Kaspersky Securelist. | RSS | <https://securelist.com/feed> |
@@ -801,6 +803,14 @@ Total: **144**
 | What the Shell? | Welcome to ”What the Shell?” where I dive into major hacks and vulnerabilities in a way meant to be accessible by anyone. Come with me as we look at each incident through an exciting lens of curiosity. Join us on our... |  | <https://feed.podbean.com/whattheshell/feed.xml> |
 | Wild West Hackin&#x27; Fest | Video uploads from Wild West Hackin' Fest on YouTube. | ATOM | <https://www.youtube.com/feeds/videos.xml?channel_id=UCef0TWni8ghLcJphdmDBoxw> |
 
+## Security (General) & Blogs
+
+Total: **1**
+
+| Feed | Description | Type | URL |
+|---|---|---:|---|
+| Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | RSS | <https://kismetwireless.net/index.xml> |
+
 ## Vendors & Product Blogs
 
 Total: **203**
@@ -1013,7 +1023,7 @@ Total: **203**
 
 ## Vulnerabilities, CVEs & Exploits
 
-Total: **231**
+Total: **232**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -1248,3 +1258,4 @@ Total: **231**
 | Xplico | Open Source Network Forensic Analysis Tool (NFAT) | RSS | <https://www.xplico.org/feed> |
 | XPN InfoSec Blog | Security research and blog updates from XPN InfoSec Blog. | RSS | <https://blog.xpnsec.com/rss.xml> |
 | Zero Day Initiative - Blog | Updates from Zero Day Initiative - Blog. | ATOM | <https://zerodayinitiative.com/blog/atom.xml> |
+| ZERONT | CISA KEV updates and remediation summaries for vulnerability triage. | RSS | <https://dankezo.github.io/zeront/feed.xml> |
