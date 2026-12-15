@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T18:37:38.499587+00:00",
-  "total": 1148,
+  "generated_at": "2026-12-15T18:51:12.009933+00:00",
+  "total": 1150,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -696,6 +696,13 @@
       "category": "General Security & Blogs"
     },
     {
+      "url": "https://www.alekseialeinikov.com/feed-security.xml",
+      "title": "Aleksei Aleinikov — Cloud & AI Security",
+      "description": "Production cloud security, Zero Trust, IAM, Kubernetes hardening, and AI security engineering deep-dives.",
+      "type": "rss",
+      "category": "General Security & Blogs"
+    },
+    {
       "url": "https://allelesecurity.com.br/blog/feed",
       "title": "Allele Security Intelligence",
       "description": "Security research and blog updates from Allele Security Intelligence.",
@@ -1158,7 +1165,7 @@
       "category": "General Security & Blogs"
     },
     {
-      "url": "https://def.camp/feed/",
+      "url": "https://def.camp/feed",
       "title": "DefCamp",
       "description": "Cybersecurity conference news, research, and technical talks from DefCamp.",
       "type": "rss",
@@ -1284,7 +1291,7 @@
       "category": "General Security & Blogs"
     },
     {
-      "url": "https://ghostproject.fr/feed/",
+      "url": "https://ghostproject.fr/feed",
       "title": "GhostProject",
       "description": "French-language cybersecurity, privacy, and defensive technology articles from GhostProject.",
       "type": "rss",
@@ -1543,7 +1550,7 @@
       "category": "General Security & Blogs"
     },
     {
-      "url": "https://joho-todai.com/tag/security/rss/",
+      "url": "https://joho-todai.com/tag/security/rss",
       "title": "Joho no Todai — Security",
       "description": "Security-related technology news and analysis from Joho no Todai (Japanese-language feed).",
       "type": "rss",
@@ -1893,7 +1900,7 @@
       "category": "General Security & Blogs"
     },
     {
-      "url": "https://parrotlinux.org/feed/",
+      "url": "https://parrotlinux.org/feed",
       "title": "Parrot Linux",
       "description": "Security distribution news, technical guides, and project updates from Parrot Linux.",
       "type": "rss",
@@ -4992,6 +4999,13 @@
       "description": "Video uploads from Wild West Hackin' Fest on YouTube.",
       "type": "atom",
       "category": "Podcasts & YouTube"
+    },
+    {
+      "url": "https://kismetwireless.net/index.xml",
+      "title": "Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
+      "description": "Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
+      "type": "rss",
+      "category": "Security (General) & Blogs"
     },
     {
       "url": "https://blog.rootshell.be/feed",
