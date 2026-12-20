@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-12-15T18:51:03.526338+00:00` (UTC)
+**Generated:** `2026-12-20T18:28:57.888063+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -14,15 +14,14 @@ This page contains the full, categorized feed list maintained in this repository
 - [Crypto & Blockchain Security](#crypto-blockchain-security) (10)
 - [Cybercrime, Darknet & Leaks](#cybercrime-darknet-leaks) (32)
 - [DFIR & Forensics](#dfir-forensics) (44)
-- [General Security & Blogs](#general-security-blogs) (289)
+- [General Security & Blogs](#general-security-blogs) (290)
 - [Government, CERT & Advisories](#government-cert-advisories) (48)
 - [Leaks & Breaches](#leaks-breaches) (18)
 - [Malware & Threat Research](#malware-threat-research) (96)
 - [OSINT, Communities & Subreddits](#osint-communities-subreddits) (33)
 - [Podcasts & YouTube](#podcasts-youtube) (144)
-- [Security (General) & Blogs](#security-general-blogs) (1)
 - [Vendors & Product Blogs](#vendors-product-blogs) (203)
-- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (232)
+- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (233)
 
 ---
 
@@ -135,7 +134,7 @@ Total: **44**
 
 ## General Security & Blogs
 
-Total: **289**
+Total: **290**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -279,6 +278,7 @@ Total: **289**
 | Jub0bs | Security research and blog updates from Jub0bs. | RSS | <https://jub0bs.com/index.xml> |
 | Just Another Blog | Security research and blog updates from Just Another Blog. | RSS | <https://s1ckb017.github.io/feed.xml> |
 | Ken Tindell's blog | Security research and blog updates from Ken Tindell's blog. | RSS | <https://kentindell.github.io/feed.xml> |
+| Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | RSS | <https://kismetwireless.net/index.xml> |
 | Kostas Ts (Medium) | Security research and blog updates from Kostas Ts (Medium). | RSS | <https://medium.com/feed/@kostas-ts> |
 | Latest Hacking News | News, research, and updates on general security & blogs from Latest Hacking News. | RSS | <https://latesthackingnews.com/feed> |
 | Latio Pulse | Weekly insights into Cloud, Application &amp; Product Security |  | <https://pulse.latio.tech/feed> |
@@ -803,14 +803,6 @@ Total: **144**
 | What the Shell? | Welcome to ”What the Shell?” where I dive into major hacks and vulnerabilities in a way meant to be accessible by anyone. Come with me as we look at each incident through an exciting lens of curiosity. Join us on our... |  | <https://feed.podbean.com/whattheshell/feed.xml> |
 | Wild West Hackin&#x27; Fest | Video uploads from Wild West Hackin' Fest on YouTube. | ATOM | <https://www.youtube.com/feeds/videos.xml?channel_id=UCef0TWni8ghLcJphdmDBoxw> |
 
-## Security (General) & Blogs
-
-Total: **1**
-
-| Feed | Description | Type | URL |
-|---|---|---:|---|
-| Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet | RSS | <https://kismetwireless.net/index.xml> |
-
 ## Vendors & Product Blogs
 
 Total: **203**
@@ -1023,7 +1015,7 @@ Total: **203**
 
 ## Vulnerabilities, CVEs & Exploits
 
-Total: **232**
+Total: **233**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -1070,6 +1062,7 @@ Total: **232**
 | CrowdSec Blog | Latest updates and insights from CrowdSec | RSS | <https://crowdsec.net/blog/rss.xml> |
 | Csandker | Security research and blog updates from Csandker. | RSS | <https://csandker.io/feed.xml> |
 | CTFtime.org: New writeups | CTFtime.org: CTF Task writeups feed. | RSS | <https://ctftime.org/writeups/rss> |
+| CVE Exploit Tracker - CISA KEV additions | New CISA KEV entries with vendor, product and remediation due date, each linked to a CVE page with EPSS, exploit references and fixed packages. | RSS | <https://logicencoder.com/feed/cvew-kev/> |
 | CVE \| THREATINT - NEW | Publicly disclosed Cybersecurity vulnerabilities based on data from the CVE® Program |  | <https://cve.threatint.com/rss/new> |
 | cve.now - CISA Known Exploited Vulnerabilities | New CISA KEV entries, each merged with CVE, GHSA, OSV, NVD and EPSS data. | RSS | <https://cve.now/feed?filter=kev> |
 | cve.now - Critical vulnerabilities | Critical CVEs (CISA KEV or CVSS 9+ in widely used software), merged from CVE, GHSA, OSV, NVD, EUVD and more. | RSS | <https://cve.now/feed?filter=critical> |
