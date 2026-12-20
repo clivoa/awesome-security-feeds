@@ -1508,7 +1508,7 @@
   type: rss
   description: Security research and blog updates from Zhongquan Li’s blogs.
 - url: https://kismetwireless.net/index.xml
-  category: Security (General) & Blogs
+  category: General Security & Blogs
   title: 'Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet'
   type: rss
   description: 'Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet'
