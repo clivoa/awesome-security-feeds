@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:51:12.009933+00:00",
+  "generated_at": "2026-12-20T18:27:56.341420+00:00",
   "total": 1150,
   "feeds": [
     {
@@ -1581,6 +1581,13 @@
       "url": "https://kentindell.github.io/feed.xml",
       "title": "Ken Tindell's blog",
       "description": "Security research and blog updates from Ken Tindell's blog.",
+      "type": "rss",
+      "category": "General Security & Blogs"
+    },
+    {
+      "url": "https://kismetwireless.net/index.xml",
+      "title": "Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
+      "description": "Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
       "type": "rss",
       "category": "General Security & Blogs"
     },
@@ -4999,13 +5006,6 @@
       "description": "Video uploads from Wild West Hackin' Fest on YouTube.",
       "type": "atom",
       "category": "Podcasts & YouTube"
-    },
-    {
-      "url": "https://kismetwireless.net/index.xml",
-      "title": "Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
-      "description": "Recent content in Kismet: Wi-Fi, Bluetooth, RF, and more on Kismet",
-      "type": "rss",
-      "category": "Security (General) & Blogs"
     },
     {
       "url": "https://blog.rootshell.be/feed",
