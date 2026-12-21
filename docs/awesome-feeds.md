@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-12-20T18:28:57.888063+00:00` (UTC)
+**Generated:** `2026-12-21T21:41:43.037757+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -21,7 +21,7 @@ This page contains the full, categorized feed list maintained in this repository
 - [OSINT, Communities & Subreddits](#osint-communities-subreddits) (33)
 - [Podcasts & YouTube](#podcasts-youtube) (144)
 - [Vendors & Product Blogs](#vendors-product-blogs) (203)
-- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (233)
+- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (234)
 
 ---
 
@@ -1015,7 +1015,7 @@ Total: **203**
 
 ## Vulnerabilities, CVEs & Exploits
 
-Total: **233**
+Total: **234**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -1028,6 +1028,7 @@ Total: **233**
 | Aleph Research | Security research and blog updates from Aleph Research. | RSS | <https://alephsecurity.com/feed.xml> |
 | Alex Plaskett | Security research and blog updates from Alex Plaskett. | RSS | <https://alexplaskett.github.io/feed.xml> |
 | Alexander Popov | Security research and blog updates from Alexander Popov. | RSS | <https://a13xp0p0v.github.io/feed.xml> |
+| All Cyber News articles | Articles on flaws attackers are exploiting now, and what to do about them. | ATOM | <https://allcybernews.com/articles/feed.xml> |
 | All Posts - Malicious Link - Blog by mubix - Rob Fuller | Security research and blog updates from All Posts - Malicious Link - Blog by mubix - Rob Fuller. | RSS | <https://malicious.link/posts/index.xml> |
 | Andrew Ayer - Blog | Updates from Andrew Ayer - Blog covering vulnerabilities, cves. | ATOM | <https://www.agwa.name/blog/feed> |
 | API Security News | The API Security News Newsletter |  | <https://apisecurity.io/feed/index.xml> |
