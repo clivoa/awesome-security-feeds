@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T18:27:56.341420+00:00",
-  "total": 1150,
+  "generated_at": "2026-12-21T21:41:43.986499+00:00",
+  "total": 1152,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -6492,6 +6492,13 @@
       "category": "Vulnerabilities, CVEs & Exploits"
     },
     {
+      "url": "https://allcybernews.com/articles/feed.xml",
+      "title": "All Cyber News articles",
+      "description": "Articles on flaws attackers are exploiting now, and what to do about them.",
+      "type": "atom",
+      "category": "Vulnerabilities, CVEs & Exploits"
+    },
+    {
       "url": "https://malicious.link/posts/index.xml",
       "title": "All Posts - Malicious Link - Blog by mubix - Rob Fuller",
       "description": "Security research and blog updates from All Posts - Malicious Link - Blog by mubix - Rob Fuller.",
@@ -6726,6 +6733,13 @@
       "url": "https://ctftime.org/writeups/rss",
       "title": "CTFtime.org: New writeups",
       "description": "CTFtime.org: CTF Task writeups feed.",
+      "type": "rss",
+      "category": "Vulnerabilities, CVEs & Exploits"
+    },
+    {
+      "url": "https://logicencoder.com/feed/cvew-kev/",
+      "title": "CVE Exploit Tracker - CISA KEV additions",
+      "description": "New CISA KEV entries with vendor, product and remediation due date, each linked to a CVE page with EPSS, exploit references and fixed packages.",
       "type": "rss",
       "category": "Vulnerabilities, CVEs & Exploits"
     },
