@@ -1517,3 +1517,8 @@
   title: Aleksei Aleinikov — Cloud & AI Security
   type: rss
   description: Production cloud security, Zero Trust, IAM, Kubernetes hardening, and AI security engineering deep-dives.
+- url: https://blog.lynxflow.co/en/index.xml
+  category: General Security & Blogs
+  title: Lynx Tech Blog — AI, Open Source & Security Engineering
+  type: rss
+  description: Bilingual engineering blog covering AI security, LLM systems, open-source tooling, and deep-research benchmarks.
