@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T21:41:43.986499+00:00",
-  "total": 1152,
+  "generated_at": "2026-12-24T12:05:56.002609+00:00",
+  "total": 1153,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -1644,6 +1644,13 @@
       "url": "https://loworbitsecurity.com/index.xml",
       "title": "Loworbitsecurity",
       "description": "Security research and blog updates from Loworbitsecurity.",
+      "type": "rss",
+      "category": "General Security & Blogs"
+    },
+    {
+      "url": "https://blog.lynxflow.co/en/index.xml",
+      "title": "Lynx Tech Blog — AI, Open Source & Security Engineering",
+      "description": "Bilingual engineering blog covering AI security, LLM systems, open-source tooling, and deep-research benchmarks.",
       "type": "rss",
       "category": "General Security & Blogs"
     },
