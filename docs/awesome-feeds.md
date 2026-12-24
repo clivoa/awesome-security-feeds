@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-12-21T21:41:43.037757+00:00` (UTC)
+**Generated:** `2026-12-24T12:06:44.655887+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -14,7 +14,7 @@ This page contains the full, categorized feed list maintained in this repository
 - [Crypto & Blockchain Security](#crypto-blockchain-security) (10)
 - [Cybercrime, Darknet & Leaks](#cybercrime-darknet-leaks) (32)
 - [DFIR & Forensics](#dfir-forensics) (44)
-- [General Security & Blogs](#general-security-blogs) (290)
+- [General Security & Blogs](#general-security-blogs) (291)
 - [Government, CERT & Advisories](#government-cert-advisories) (48)
 - [Leaks & Breaches](#leaks-breaches) (18)
 - [Malware & Threat Research](#malware-threat-research) (96)
@@ -134,7 +134,7 @@ Total: **44**
 
 ## General Security & Blogs
 
-Total: **290**
+Total: **291**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -287,6 +287,7 @@ Total: **290**
 | LockBoxx | Security research and blog updates from LockBoxx. | RSS | <https://feeds.feedburner.com/blogspot/ofozM> |
 | Lohrmann on Cybersecurity | RSS feed for Lohrmann on Cybersecurity, covering general security & blogs news and updates. | RSS | <https://feeds.feedburner.com/govtech/blogs/lohrmann_on_infrastructure> |
 | Loworbitsecurity | Security research and blog updates from Loworbitsecurity. | RSS | <https://loworbitsecurity.com/index.xml> |
+| Lynx Tech Blog — AI, Open Source & Security Engineering | Bilingual engineering blog covering AI security, LLM systems, open-source tooling, and deep-research benchmarks. | RSS | <https://blog.lynxflow.co/en/index.xml> |
 | m417z / blog | Security research and blog updates from m417z / blog. | RSS | <https://m417z.com/feed.xml> |
 | Made of Bugs | Security research, systems programming, and performance engineering from Made of Bugs. | RSS | <https://blog.nelhage.com/atom.xml> |
 | maia blog | Security research and blog updates from maia blog. | RSS | <https://maia.crimew.gay/feed.xml> |
