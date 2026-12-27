@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T12:05:56.002609+00:00",
-  "total": 1153,
+  "generated_at": "2026-12-27T14:36:39.470206+00:00",
+  "total": 1154,
   "feeds": [
     {
       "url": "https://blog.cryptographyengineering.com/feed",
@@ -8063,6 +8063,13 @@
       "url": "https://zerodayinitiative.com/blog/atom.xml",
       "title": "Zero Day Initiative - Blog",
       "description": "Updates from Zero Day Initiative - Blog.",
+      "type": "atom",
+      "category": "Vulnerabilities, CVEs & Exploits"
+    },
+    {
+      "url": "https://firmware-index.zerolog.ch/feeds/advisories.xml",
+      "title": "ZeroLog Firmware Index - Hardware Security Advisories",
+      "description": "CVE and vendor advisories for server, storage and network firmware, with affected models and fixed versions where available.",
       "type": "atom",
       "category": "Vulnerabilities, CVEs & Exploits"
     },
