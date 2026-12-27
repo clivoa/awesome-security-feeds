@@ -2,7 +2,7 @@
 
 This page contains the full, categorized feed list maintained in this repository.
 
-**Generated:** `2026-12-24T12:06:44.655887+00:00` (UTC)
+**Generated:** `2026-12-27T14:36:38.637316+00:00` (UTC)
 
 > Source of truth remains the YAML files under `feeds/`.
 
@@ -21,7 +21,7 @@ This page contains the full, categorized feed list maintained in this repository
 - [OSINT, Communities & Subreddits](#osint-communities-subreddits) (33)
 - [Podcasts & YouTube](#podcasts-youtube) (144)
 - [Vendors & Product Blogs](#vendors-product-blogs) (203)
-- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (234)
+- [Vulnerabilities, CVEs & Exploits](#vulnerabilities-cves-exploits) (235)
 
 ---
 
@@ -1016,7 +1016,7 @@ Total: **203**
 
 ## Vulnerabilities, CVEs & Exploits
 
-Total: **234**
+Total: **235**
 
 | Feed | Description | Type | URL |
 |---|---|---:|---|
@@ -1253,4 +1253,5 @@ Total: **234**
 | Xplico | Open Source Network Forensic Analysis Tool (NFAT) | RSS | <https://www.xplico.org/feed> |
 | XPN InfoSec Blog | Security research and blog updates from XPN InfoSec Blog. | RSS | <https://blog.xpnsec.com/rss.xml> |
 | Zero Day Initiative - Blog | Updates from Zero Day Initiative - Blog. | ATOM | <https://zerodayinitiative.com/blog/atom.xml> |
+| ZeroLog Firmware Index - Hardware Security Advisories | CVE and vendor advisories for server, storage and network firmware, with affected models and fixed versions where available. | ATOM | <https://firmware-index.zerolog.ch/feeds/advisories.xml> |
 | ZERONT | CISA KEV updates and remediation summaries for vulnerability triage. | RSS | <https://dankezo.github.io/zeront/feed.xml> |
