@@ -1177,6 +1177,7 @@
       <outline text="Xplico" title="Xplico" type="rss" xmlUrl="https://www.xplico.org/feed" htmlUrl="https://www.xplico.org/feed" description="Open Source Network Forensic Analysis Tool (NFAT)" />
       <outline text="XPN InfoSec Blog" title="XPN InfoSec Blog" type="rss" xmlUrl="https://blog.xpnsec.com/rss.xml" htmlUrl="https://blog.xpnsec.com/rss.xml" description="Security research and blog updates from XPN InfoSec Blog." />
       <outline text="Zero Day Initiative - Blog" title="Zero Day Initiative - Blog" type="atom" xmlUrl="https://zerodayinitiative.com/blog/atom.xml" htmlUrl="https://zerodayinitiative.com/blog/atom.xml" description="Updates from Zero Day Initiative - Blog." />
+      <outline text="ZeroLog Firmware Index - Hardware Security Advisories" title="ZeroLog Firmware Index - Hardware Security Advisories" type="atom" xmlUrl="https://firmware-index.zerolog.ch/feeds/advisories.xml" htmlUrl="https://firmware-index.zerolog.ch/feeds/advisories.xml" description="CVE and vendor advisories for server, storage and network firmware, with affected models and fixed versions where available." />
       <outline text="ZERONT" title="ZERONT" type="rss" xmlUrl="https://dankezo.github.io/zeront/feed.xml" htmlUrl="https://dankezo.github.io/zeront/feed.xml" description="CISA KEV updates and remediation summaries for vulnerability triage." />
     </outline>
   </body>
