@@ -1,0 +1,17 @@
+- url: https://ctftime.org/event/list/upcoming/rss/
+  category: Leaks & Breaches
+  title: 'CTFtime.org: upcoming CTF events'
+  type: rss
+  description: CTFtime.org upcoming CTF events feed.
+  discovery:
+    discovered_at: '2026-12-28T16:40:24.559364Z'
+    score: 16
+    matched_keywords:
+    - apt
+    - breach
+    - edr
+    - exploit
+    - rce
+    - ttp
+    discovered_via: rel=alternate
+    url_hash: 59740380d9db1fdeb8af4eb187bf76f4402dbbfa
