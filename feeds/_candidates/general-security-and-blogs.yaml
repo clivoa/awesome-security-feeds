@@ -1,0 +1,17 @@
+- url: https://events.ccc.de/feed
+  category: General Security & Blogs
+  title: CCC Event Blog
+  type: rss
+  description: Recent content on CCC Event Blog
+  discovery:
+    discovered_at: '2026-12-28T16:44:33.785137Z'
+    score: 19
+    matched_keywords:
+    - apt
+    - edr
+    - exploit
+    - ioc
+    - rce
+    - ttp
+    discovered_via: rel=alternate
+    url_hash: ed6040b9db04e589c143c18809ba797a4569e87d
